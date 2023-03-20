@@ -1,8 +1,8 @@
-# Oppervlaktereductie cq. gebiedsreductie
+# Oppervlaktereductie c.q. gebiedsreductie
 
 ## Introductie
 
-De statistiek van neerslag op een puntlocatie wijkt af van de statistiek van neerslag over een groot gebied. Hoe groter het gebied, hoe kleiner de neerslagsom bij een gegeven herhalingstijd en duur.
+De statistiek van neerslag op een puntlocatie wijkt af van de statistiek van neerslag over een groot gebied. Hoe groter het gebied, hoe kleiner de neerslagsom die hoort bij de gegeven herhalingstijd en neerslagduur. Doorgaans ligt de reductiefactor tussen de 0.85 en 1.00.
 
 Om de statistieken van puntneerslag te kunnen toepassen op een groot gebied is het nodig om de neerslagvolumes uit Meteobase te reduceren. Meteobase biedt de gebruiker de mogelijkheid om dit te doen. Onder het menu _Statistiek_ - _Oppervlaktereductie_ vindt u de app Oppervlaktereductie.
 
@@ -19,9 +19,7 @@ Het R-script van Aart Overeem berekent neerslagvolumes (mm) voor alle combinatie
 * herhalingstijden (jaren): [0.5, 1, 2, 5, 10, 20, 25, 30, 50, 100]
 * neerslagduren (uren): [0.25, 0.5, 1, 2, 4, 8 , 12, 24, 48, 96, 192, 216]
 
-Het doet dit voor een gegeven gebiedsoppervlak, uitgedrukt in km2.
-De volgende onder- en bovengrens gelden voor het op te geven gebiedsoppervlak: resp. 5.73 km2 (één pixel van KNMI-rasters) en 968.37 km2.
-De neerslagvolumes worden weggeschreven naar een tekstbestand.
+Dit gebeurt op basis van tabellen waarin voor iedere neerslagduur en gebiedsgrootte de parameterwaarden van de GEV-kansverdeling zijn vastgelegd.De gebruiker kan zijn gebiedsoppervlak opgeven in km2. Als onder- en bovengrens voor het op te geven gebiedsoppervlak geldt resp. 5.73 km2 (één pixel van KNMI-rasters) en 968.37 km2. De berekende neerslagvolumes worden weggeschreven naar een tekstbestand.
 
 ## Bewerking van het script ten behoeve van Meteobase
 Voor Meteobase was de wens om te komen tot reductiefactoren, gegeven een gebiedsoppervlak. Om dit te bewerkstelligen wordt het script van Overeem steeds tweemaal uitgevoerd:
