@@ -19,7 +19,7 @@ Het R-script van Aart Overeem berekent neerslagvolumes (mm) voor alle combinatie
 * herhalingstijden (jaren): [0.5, 1, 2, 5, 10, 20, 25, 30, 50, 100]
 * neerslagduren (uren): [0.25, 0.5, 1, 2, 4, 8 , 12, 24, 48, 96, 192, 216]
 
-Dit gebeurt op basis van tabellen waarin voor iedere neerslagduur en gebiedsgrootte de parameterwaarden van de GEV-kansverdeling zijn vastgelegd.De gebruiker kan zijn gebiedsoppervlak opgeven in km2. Als onder- en bovengrens voor het op te geven gebiedsoppervlak geldt resp. 5.73 km2 (één pixel van KNMI-rasters) en 968.37 km2. De berekende neerslagvolumes worden weggeschreven naar een tekstbestand.
+Dit gebeurt op basis van tabellen waarin voor iedere neerslagduur en gebiedsgrootte de parameterwaarden van de GEV-kansverdeling zijn vastgelegd. De gebruiker kan zijn gebiedsoppervlak opgeven in km2. Als onder- en bovengrens voor het op te geven gebiedsoppervlak geldt resp. 5.73 km2 (één pixel van KNMI-rasters) en 968.37 km2. De berekende neerslagvolumes worden weggeschreven naar een tekstbestand.
 
 ## Bewerking van het script ten behoeve van Meteobase
 Voor Meteobase was de wens om te komen tot reductiefactoren, gegeven een gebiedsoppervlak. Om dit te bewerkstelligen wordt het script van Overeem steeds tweemaal uitgevoerd:
