@@ -6,6 +6,9 @@ De functionaliteit is te vinden onder _Regenduurlijnen 2019_ in het menu _Statis
 
 ![image](https://user-images.githubusercontent.com/9431285/226476426-ded1772c-97d5-4486-9563-c507b15c5b2b.png)
 
+De gebruiker selecteert een zichtjaar en bijbehorend hoekpunt in de selectielijsten. We merken op dat voor het jaargetijde alleen kan worden gekozen tussen Winterperiode en Jaarrond. De reden voor het ontbreken van zomerstatistieken is dat de jaarrond-statistieken identiek zijn aan de zomerstatistieken.
+
+Door op de knop <bereken> te drukken wordt de grafiek met regenduurlijnen gevuld. De gebruiker kan de regenduurlijnen downloaden als afbeelding of in de vorm van een CSV-bestand. Optioneel kan een extra regenduurlijn voor een gewenste herhalingstijd worden toegevoegd.
 
 ![image](https://user-images.githubusercontent.com/9431285/226476188-c56c364f-5401-49eb-9627-93d9e68539dc.png)
 
