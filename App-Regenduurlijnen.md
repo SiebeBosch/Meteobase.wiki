@@ -13,7 +13,7 @@ Door op de knop <bereken> te drukken wordt de grafiek met regenduurlijnen gevuld
 ![image](https://user-images.githubusercontent.com/9431285/226476188-c56c364f-5401-49eb-9627-93d9e68539dc.png)
 
 ## Werking van het script
-Het script achter de regenduurlijnen-app is geschreven in Python en is [hier](https://github.com/SiebeBosch/Meteobase/tree/master/frontend/meteobase/python) te vinden. 
+Het script achter de regenduurlijnen-app is geschreven in Python en is [hier](https://github.com/SiebeBosch/Meteobase/tree/master/frontend/meteobase/python) te vinden. Het script berekent de neerslagstatistieken op basis van de kansverdelingsparameters zoals vastgelegd in [dit Excel-bestand.](https://github.com/SiebeBosch/Meteobase/blob/master/frontend/meteobase/python/mbase_api/resources/Regenduurlijnparameters.xlsm)
 
 ## Implementatie
 De app bestaat uit een Python-API, geschreven in [Flask](https://flask.palletsprojects.com/en/2.2.x/), geserveerd door de lichtgewicht [Waitress](https://github.com/Pylons/waitress)-server. Diezelfde server verzorgt ook de communicatie met de oppervlaktereductie-app.
