@@ -6,6 +6,8 @@ De statistiek van neerslag op een puntlocatie wijkt af van de statistiek van nee
 
 Om de statistieken van puntneerslag te kunnen toepassen op een groot gebied is het nodig om de neerslagvolumes uit Meteobase te reduceren. Meteobase biedt de gebruiker de mogelijkheid om dit te doen. Onder het menu _Statistiek_ - _Oppervlaktereductie_ vindt u de app Oppervlaktereductie.
 
+![image](https://user-images.githubusercontent.com/9431285/226475361-69eb45e0-aa86-4ce8-9766-a1a4e2ae14e5.png)
+
 De gebruiker geeft een gebiedsgrootte (in km2) op en de app produceert voor een groot aantal combinaties van neerslagduren en herhalingstijden de bijbehorende reductie. De reductie is uitgedrukt als een fractie die moet worden toegepast op het puntneerslagvolume.
 
 ![image](https://user-images.githubusercontent.com/9431285/226468835-3d8fc0fc-dad7-40b2-a21d-782f963eae09.png)
