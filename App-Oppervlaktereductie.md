@@ -28,7 +28,7 @@ Voor Meteobase was de wens om te komen tot reductiefactoren, gegeven een gebieds
 Door de berekende volumes op elkaar te delen verkrijgen we de reductiefactor. Voor iedere combinatie van neerslagduur en herhalingstijd wordt de reductiefactor in de grafiek geplot, waarna de gebruiker die kan downloaden; zowel als afbeelding als in csv-formaat.
 
 ## Implementatie
-De app draait op de server van Meteobase in de vorm van een Python-API die wordt geserveerd met de lichtgewicht Waitress-server.
+De app draait op de server van Meteobase in de vorm van een Python-API die wordt geserveerd met de lichtgewicht [Waitress](https://github.com/Pylons/waitress)-server.
 Diezelfde server verzorgt ook de communicatie met de regenduurlijnen-app. 
 
 De Waitress-server kan op de Meteobase-server worden gestart door python\run_wiwb.bat te starten.
