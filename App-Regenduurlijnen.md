@@ -16,6 +16,6 @@ Door op de knop <bereken> te drukken wordt de grafiek met regenduurlijnen gevuld
 Het script achter de regenduurlijnen-app is geschreven in Python en is [hier](https://github.com/SiebeBosch/Meteobase/tree/master/frontend/meteobase/python) te vinden. Het script berekent de neerslagstatistieken op basis van de kansverdelingsparameters zoals vastgelegd in [dit Excel-bestand](https://github.com/SiebeBosch/Meteobase/blob/master/frontend/meteobase/python/mbase_api/resources/Regenduurlijnparameters.xlsm). Een en ander uiteraard ook conform de statistieken uit STOWA, 2019.
 
 ## Implementatie
-De app bestaat uit een Python-API, geschreven in [Flask](https://flask.palletsprojects.com/en/2.2.x/), geserveerd door de lichtgewicht [Waitress](https://github.com/Pylons/waitress)-server. Diezelfde server verzorgt ook de communicatie met de oppervlaktereductie-app.
+De app bestaat uit een Python-API, geschreven in [Flask](https://flask.palletsprojects.com/en/2.2.x/) en geserveerd door een lichtgewicht [Waitress](https://github.com/Pylons/waitress)-server. Diezelfde server verzorgt ook de communicatie met de oppervlaktereductie-app.
 
 De Waitress-server kan op de Meteobase-server worden gestart door python\run_wiwb.bat te starten.
