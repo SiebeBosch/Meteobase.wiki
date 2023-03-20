@@ -12,3 +12,5 @@ Door op de knop <bereken> te drukken wordt de grafiek met regenduurlijnen gevuld
 
 ![image](https://user-images.githubusercontent.com/9431285/226476188-c56c364f-5401-49eb-9627-93d9e68539dc.png)
 
+## Implementatie
+De app bestaat uit een Python-API die wordt geserveerd door de lichtgewicht [Waitress](https://github.com/Pylons/waitress)-server. 
