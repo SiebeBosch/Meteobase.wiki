@@ -2,7 +2,7 @@
 
 ## Introductie
 
-De statistiek van neerslag op een puntlocatie wijkt af van de statistiek van neerslag over een groot gebied. Hoe groter het gebied, hoe kleiner de neerslagsom die hoort bij de gegeven herhalingstijd en neerslagduur. Doorgaans ligt de reductiefactor tussen de 0.85 en 1.00.
+De statistiek van neerslag op een puntlocatie wijkt af van de statistiek van neerslag over een groot gebied. Hoe groter het gebiedsoppervlak, hoe kleiner de neerslagsom die hoort bij de gegeven herhalingstijd en neerslagduur. Doorgaans ligt de reductiefactor ergens tussen de 0.85 en 1.00.
 
 Om de statistieken van puntneerslag te kunnen toepassen op een groot gebied is het nodig om de neerslagvolumes uit Meteobase te reduceren. Meteobase biedt de gebruiker de mogelijkheid om dit te doen. Onder het menu _Statistiek_ - _Oppervlaktereductie_ vindt u de app Oppervlaktereductie.
 
