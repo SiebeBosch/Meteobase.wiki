@@ -12,16 +12,33 @@ De gebruiker geeft een gebiedsgrootte (in km2) op en de app produceert voor een 
 
 ![image](https://user-images.githubusercontent.com/9431285/226468835-3d8fc0fc-dad7-40b2-a21d-782f963eae09.png)
 
-De basis achter deze app is het R-script van Aart Overeem (KNM). U vindt het oorspronkelijke script van Overeem en bijbehorende brongegevens [hier.](https://github.com/SiebeBosch/Meteobase/tree/master/frontend/meteobase/R)
+De basis achter deze app is het R-script van Aart Overeem (KNM). U vindt het script van Overeem en bijbehorende brongegevens [hier.](https://github.com/SiebeBosch/Meteobase/tree/master/frontend/meteobase/R)
 
-Ten behoeve van Meteobase hebben wij de code uit dit script omgeschreven naar Python en ondergebracht in de regenduurlijnen-API. De Python-broncode vindt u [hier.](https://github.com/SiebeBosch/Meteobase/tree/master/frontend/meteobase/python)
+Het script betrekt zijn kansverdelingsparameters voor de GEV-kansverdeling uit tekstbestanden die in diezelfde map staan. Voor iedere neerslagduur is er een eigen tekstbestand met daarin de parameterwaarden voor de GEV-kansverdeling:
+
+* Tabel_GEV_area_15min.dat
+* Tabel_GEV_area_30min.dat
+* Tabel_GEV_area_60min.dat
+* Tabel_GEV_area_120min.dat
+* Tabel_GEV_area_04H.dat
+* Tabel_GEV_area_08H.dat
+* Tabel_GEV_area_12H.dat
+* Tabel_GEV_area_24H.dat
+* Tabel_GEV_area_02D.dat
+* Tabel_GEV_area_04D.dat
+* Tabel_GEV_area_08D.dat
+* Tabel_GEV_area_09D.dat
+
+Merk op dat het gebiedsoppervlakte in deze bestanden is uitgedrukt in pixels van de KNMI-rasters. Een pixel beslaat 5.73 km2.
+
+Ten behoeve van Meteobase hebben wij een Python-schil om dit R-script heen geschreven en ondergebracht in de regenduurlijnen-API. De Python-broncode vindt u [hier.](https://github.com/SiebeBosch/Meteobase/tree/master/frontend/meteobase/python)
 
 ## Werking van het oorspronkelijke script
 Het R-script van Aart Overeem berekent neerslagvolumes (mm) voor alle combinaties van de volgende herhalingstijd en neerslagduur:
 * herhalingstijden (jaren): [0.5, 1, 2, 5, 10, 20, 25, 30, 50, 100]
 * neerslagduren (uren): [0.25, 0.5, 1, 2, 4, 8 , 12, 24, 48, 96, 192, 216]
 
-Dit gebeurt op basis van tabellen waarin voor iedere neerslagduur en gebiedsgrootte de parameterwaarden van de GEV-kansverdeling zijn vastgelegd. De gebruiker kan zijn gebiedsoppervlak opgeven in km2. Als onder- en bovengrens voor het op te geven gebiedsoppervlak geldt resp. 5.73 km2 (één pixel van KNMI-rasters) en 968.37 km2. De berekende neerslagvolumes worden weggeschreven naar een tekstbestand.
+Dit gebeurt op basis van de eerdergenoemde tabellen waarin voor iedere neerslagduur en gebiedsgrootte de parameterwaarden van de GEV-kansverdeling zijn vastgelegd. De gebruiker kan zijn gebiedsoppervlak opgeven in km2. Als onder- en bovengrens voor het op te geven gebiedsoppervlak geldt resp. 5.73 km2 (één pixel van KNMI-rasters) en 968.37 km2. De berekende neerslagvolumes worden weggeschreven naar een tekstbestand.
 
 ## Bewerking van het script ten behoeve van Meteobase
 Voor Meteobase was de wens om te komen tot reductiefactoren, gegeven een gebiedsoppervlak. Daarnaast moest het script kunnen draaien op de server van Meteobase. Om dit te bewerkstelligen hebben wij het script geconverteerd naar Python en wordt het bij iedere opdracht tweemaal uitgevoerd:
