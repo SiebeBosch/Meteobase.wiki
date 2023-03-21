@@ -1,22 +1,19 @@
 # De SAT-DATA 2.0 dataset
 
 ## Introductie
-Omwille van de reproduceerbaarheid van vroegere gegevens en modelresultaten hebben wij op verzoek van HDSR de dataset SAT-DATA 2.0 ter beschikking gesteld op Meteobase. Deze dataset bevat de werkelijke verdamping en het verdampingstekort voor de jaren 2016, 2017 en 2018. U vindt de documentatie [hier](https://www.meteobase.nl/meteobase/downloads/fixed/literatuur/20171101_Methodiek%20SAT-DATA_eLEAF_v4.pdf).
+Omwille van de reproduceerbaarheid van vroegere gegevens en modelresultaten hebben wij op verzoek van HDSR de dataset SAT-DATA 2.0 ter beschikking gesteld op Meteobase. Versie 2.0 is de voorloper van versie 3.0 die eveneens op Meteobase wordt aangeboden. Versie 2.0 bevat de werkelijke verdamping en het verdampingstekort voor de jaren 2016, 2017 en 2018. U vindt de documentatie [hier](https://www.meteobase.nl/meteobase/downloads/fixed/literatuur/20171101_Methodiek%20SAT-DATA_eLEAF_v4.pdf).
 
-Inmiddels is SAT-DATA 3.0 volledig operationeel op Meteobase. Deze data is te downloaden onder het menu _Rasterdata_ - _Downloaden_.
+De data is te downloaden onder het menu _Rasterdata_ - _Downloaden_.
 
-![image](https://user-images.githubusercontent.com/9431285/226547770-397ff1c5-90b3-4bab-8ad7-9378f79a69e9.png)
+![image](https://user-images.githubusercontent.com/9431285/226554936-ba8aae12-7858-45c6-a7d1-a0d1f458c919.png)
 
 Hier heeft de gebruiker de keuze voor de volgende soorten gegevens:
 
 * Actuele evapotranspiratie
 * Verdampingstekort
 
-![image](https://user-images.githubusercontent.com/9431285/226547912-9d338538-df55-4726-94ff-29625d4633a4.png)
-
 ## Implementatie
 
-De voorloper van SAT-DATA 3.0, namelijk SAT-DATA 2.0, staat integraal op Meteobase en is te vinden onder het menu _Rasterdata_ - _SAT-DATA 2.0_.
 
 ![image](https://user-images.githubusercontent.com/9431285/226553103-175b0b42-9a73-4aea-b1a6-d0b10106c05a.png)
 
