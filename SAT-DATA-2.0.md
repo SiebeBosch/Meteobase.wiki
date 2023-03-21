@@ -3,7 +3,7 @@
 ## Introductie
 Omwille van de reproduceerbaarheid van vroegere gegevens en modelresultaten hebben wij op verzoek van HDSR de dataset SAT-DATA 2.0 ter beschikking gesteld op Meteobase. Versie 2.0 is de voorloper van versie 3.0 die eveneens op Meteobase wordt aangeboden. Versie 2.0 bevat de werkelijke verdamping en het verdampingstekort voor de jaren 2016, 2017 en 2018. U vindt de documentatie [hier](https://www.meteobase.nl/meteobase/downloads/fixed/literatuur/20171101_Methodiek%20SAT-DATA_eLEAF_v4.pdf).
 
-De data is te downloaden onder het menu _Rasterdata_ - _Downloaden_.
+De data is te downloaden onder het menu _Rasterdata_ - _SAT-DATA 2.0_.
 
 ![image](https://user-images.githubusercontent.com/9431285/226554936-ba8aae12-7858-45c6-a7d1-a0d1f458c919.png)
 
