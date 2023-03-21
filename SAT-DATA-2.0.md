@@ -9,7 +9,7 @@ De data is te downloaden onder het menu _Rasterdata_ - _SAT-DATA 2.0_.
 
 Hier heeft de gebruiker de keuze voor de volgende soorten gegevens:
 
-* Actuele evapotranspiratie
+* Werkelijke verdamping
 * Verdampingstekort
 
 ## Implementatie
